@@ -4,7 +4,7 @@ To view and interact with the page in a browser, unzip the attached archive into
 
 [wpt.servo.org-21-11-2024.zip](https://github.com/user-attachments/files/17867552/wpt.servo.org-21-11-2024.zip)
 
-We also have some screenshots of the some of the important test suites (/css, /css2, 'All WPT Suites') for quick reference:
+We also have some screenshots of the some of the important test suites (/css, /css2, 'All WPT tests') for quick reference:
 
 
 ![Screenshot 2024-11-22 at 13-28-30 Servo WPT scores](https://github.com/user-attachments/assets/2b45e297-7d4a-4b2f-894f-d6f283174c67)
